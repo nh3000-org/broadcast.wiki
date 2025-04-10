@@ -1,0 +1,34 @@
+To generate radio content, a stub will be used.  The stub contains all of the categories that the schedule will play.  
+
+Rip the music as 192k mp3 with no extra data (like album cover)
+
+The stub is a file based system where you will put content that can be imported to the schedule.  Each entry consists of a file name with specific elements with the format of:
+
+ARTIST-SONG-ALBUM.mp3
+
+To handle top40 (new music) each entry will have 3 files, as illustrated below:
+
+ARTIST-SONG-ALBUM.mp3
+
+ARTIST-SONG-ALBUMINTRO.mp3
+
+ARTIST-SONG-ALBUMOUTRO.mp3
+
+Where intro/outro provides an intro or outro for each new song.  The player randonly selects an into or outro for the song when it is in the top40 category.  If the music is moved to another category then the intro/outro entries are removed.
+
+For Adds use the album portion of the encoding to signify a billing interface.
+
+This setup implies the following work flow:
+
+## Music Director
+
+Picks the songs and places them in the stub using the above attributes.  If the song is a top40, then voice tracking should be done.  The song is voice tracked with the intro/outro and placed in the stub.
+
+## Administrator
+
+The stub is moved to the server and imported.  It is wise to time the import during a song play to eliminated any errors related to timing.
+
+## Access
+
+The server is located at the tower.  I will be working out the exact logistics as more information becomes available.  Remote access to the system will not be allowed.  A VPN or something similar will be required.
+
