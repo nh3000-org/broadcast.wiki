@@ -59,6 +59,23 @@ A convenience HTTP interfaces is available to upload and process a stub.  Point 
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
 
+# Windows Remote Access From Ubuntu Virtual Machine Not Needed for Upload and Download
+
+This is used to run the application locally through the VPN
+
+Install VirtualBox 
+
+In VirtualBox:
+
+* Install latest Ubuntu with bridging network
+
+* Follow Remote Access instructions below
+
+* Get the binary application from the WIKI
+
+
+
+
 # Remote Access
 
 Install the VPN as per your routers instructions.
