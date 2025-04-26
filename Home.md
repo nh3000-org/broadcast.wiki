@@ -82,7 +82,7 @@ Install the VPN as per your routers instructions.
 
 Connect to the VPN.
 
-Connect to the Remote Desktop, using [Remmina](https://remmina.org/).  NEVER log out just disconnect the RDP client. 
+Install [NoMachine Remote Desltop Client](https://www.nomachine.com/) 
 
 Move your content using a FTP client.
 
