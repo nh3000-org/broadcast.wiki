@@ -80,6 +80,25 @@ Ensure the primary node is running and the replica node is configured correctly.
 Start the PostgreSQL service on the replica node to begin streaming replication.
 
 
+# Install Cloudflare WARP
+
+# Install NoMachine
+
+# Install NATS
+
+# Generate KEYS using cloudflare ssh tools
+
+# Install GO
+
+# Install broadcast
+
+# Setup autostarts
+
+# update postgresql with schedule
+
+# setup DNS
+
+
 
 
 
