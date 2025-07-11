@@ -31,15 +31,19 @@ Looks like the server is going to cost 5k each and need 2.
 
 [HPE ProLiant ML110 Gen11 5416S 2.0GHz 16-core 1P 32GB-R VROC 8SFF 800W RPS Server](https://www.newegg.com/hpe-proliant-ml110-gen11-tower/p/0XP-00VY-00AY3?Item=0XP-00VY-00AY3&SoldByNewegg=1)
 
+or 
+
 [Dell PowerEdge T150](https://www.newegg.com/server-system-configurator/PowerEdge-T150-Server/59-155-957)
 
-[Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm)
+and 
 
-[Graphics Card](https://www.newegg.com/p/pl?d=NVIDIA+GeForce+RTX+4060+Ti)
+[Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm) per server
 
-[Optimod](https://www.orban.com/overview-optimod-5950-audio-processor)
+[Graphics Card](https://www.newegg.com/p/pl?d=NVIDIA+GeForce+RTX+4060+Ti) per server
 
-[Business Router](https://www.neweggbusiness.com/product/product.aspx?item=9b-0xp-000a-005d9)
+[Optimod](https://www.orban.com/overview-optimod-5950-audio-processor) at broadcast tower
+
+[Business Router](https://www.neweggbusiness.com/product/product.aspx?item=9b-0xp-000a-005d9) at tower
 
 # Networking
 
