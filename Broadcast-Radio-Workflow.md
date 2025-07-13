@@ -2,9 +2,9 @@ To generate radio content, a stub will be used.  The stub contains all of the ca
 
 Voices for the station should be divided inti:
 
-* DJMORNING
-* DJAFTERNOON
-* MUSICVT
+* DJMORNING - is a play once then delete
+* DJAFTERNOON - is a play once then delete
+* MUSICVT - is into/outro for top40
 
 Rip the music as 192k mp3 with no extra data (like album cover)
 
