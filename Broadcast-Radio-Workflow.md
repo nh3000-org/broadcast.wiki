@@ -1,5 +1,11 @@
 To generate radio content, a stub will be used.  The stub contains all of the categories that the schedule will play.  
 
+Voices for the station should be divided inti:
+
+* DJMORNING
+* DJAFTERNOON
+* MUSICVT
+
 Rip the music as 192k mp3 with no extra data (like album cover)
 
 The stub is a file based system where you will put content that can be imported to the schedule.  Each entry consists of a file name with specific elements with the format of:
