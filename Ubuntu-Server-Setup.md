@@ -44,6 +44,14 @@ KbdInteractiveAuthentication yes
 
 systemctl restart ssh
 
+# HTTPS Web Server
+
+go to broadcast/cmd/servehttp
+
+execute httpstls.sh to create certificate
+
+sign in to GUI and update the configuration for the web access
+
 # Install Postgresql 
 
 apt install postgresql 
