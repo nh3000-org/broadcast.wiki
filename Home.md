@@ -63,7 +63,7 @@ A convenience HTTP interfaces is available to upload and process a stub.  Point 
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
 
-# Remote Access
+# Remote Access ADMIN
 
 Install the VPN as per your routers instructions.
 
@@ -71,12 +71,16 @@ Connect to the VPN.
 
 Install [NoMachine Remote Desktop Client](https://www.nomachine.com/) 
 
-Move your content using a FTP client.
-
-Then use the application to import the stub.
+Access the desktop application.
 
 
-FTP your stubs/content to the server to be used by the application.
+# Remote Access for STUB
+
+Access the VPN
+
+Point your browser to the provided URL
+
+
 
 
 # Schedule
