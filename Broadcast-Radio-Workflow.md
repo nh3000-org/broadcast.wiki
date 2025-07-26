@@ -2,15 +2,23 @@ To generate radio content, a stub will be used.  The stub contains all of the ca
 
 Advertising has a different type of schedule where the number of spins is actually the number of minutes of advertising.
 
+There is a general setting to set the maximum minutes of Adds to play.
+
 Advertising is defined by hour part that the add is allowed to be played.
+
+The DJ can voice track the adds to be played during their segments.
+
+Advertising must be done in in the application to set the start,stop, hour parts max spins.  The application provides an upload feature.
 
 Traffic will report the spins for the adds.  
 
-Voices for the station should be divided inti:
+Voices for the station should be divided into:
 
 * DJMORNING - is a play once then delete
 * DJAFTERNOON - is a play once then delete
-* MUSICVT - is into/outro for top40
+* MUSICVT - is into/outro for currents
+
+The MUSICVT
 
 Rip the music as 192k mp3 with no extra data (like album cover)
 
@@ -18,7 +26,7 @@ The stub is a file based system where you will put content that can be imported 
 
 ARTIST-SONG-ALBUM.mp3
 
-To handle top40 (new music) each entry will have 3 files, as illustrated below:
+To handle currents (new music) each entry will have 3 files, as illustrated below:
 
 ARTIST-SONG-ALBUM.mp3
 
@@ -28,7 +36,7 @@ ARTIST-SONG-ALBUMOUTRO.mp3
 
 Where intro/outro provides an intro or outro for each new song.  The player randonly selects an into or outro for the song when it is in the top40 category.  If the music is moved to another category then the intro/outro entries are removed.
 
-For Adds use the album portion of the encoding to signify a billing interface.
+For Advertising  use the album portion of the encoding to signify a billing interface.
 
 This setup implies the following work flow:
 
