@@ -1,5 +1,11 @@
 To generate radio content, a stub will be used.  The stub contains all of the categories that the schedule will play.  
 
+Advertising has a different type of schedule where the number of spins is actually the number of minutes of advertising.
+
+Advertising is defined by hour part that the add is allowed to be played.
+
+Traffic will report the spins for the adds.  
+
 Voices for the station should be divided inti:
 
 * DJMORNING - is a play once then delete
