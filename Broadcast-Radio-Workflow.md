@@ -1,10 +1,10 @@
-To generate radio content, a stub will be used.  The stub contains all of the categories that the schedule will play.  
+To generate radio content, a stub will be used.  The stub contains all of the categories that the schedule will play.  The music ones are currents and re-currents. 
 
 Advertising has a different type of schedule where the number of spins is actually the number of minutes of advertising.
 
 There is a general setting to set the maximum minutes of Adds to play.
 
-Advertising is defined by hour part that the add is allowed to be played.
+Advertising is defined by hour part that the ad is allowed to be played.
 
 The DJ can voice track the adds to be played during their segments.
 
