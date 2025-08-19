@@ -2,6 +2,15 @@ To generate radio content, a stub will be used.  The stub contains all of the ca
 
 Advertising has a different type of schedule where the number of spins is actually the number of minutes of advertising.
 
+Ads can be entered through the stub but will not play.
+
+To enable the adds to play aditional information is required that the GUI provides.
+
+* A mask to tell the system what hour parts the add will play.
+* The max number of spins per day.
+* The max spins per hour.
+* Expires on date.
+
 There is a general setting to set the maximum minutes of Adds to play.
 
 Advertising is defined by hour part that the ad is allowed to be played.
