@@ -3,7 +3,7 @@
 Enter the application password.  Once Authenticated the following interface is presented.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/web-access.png)
-![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-login.png)
+
 
 The following sections are available:
 
