@@ -17,3 +17,4 @@ The live segments are precorded with 1 minute or 5 minutes or blank content to a
 
 This works by the dj looking for the segment and using stereo tools to switch the inputs to the board.
 
+![](https://github.com/nh3000-org/broadcast/blob/main/screenshots/djconsole.png)
