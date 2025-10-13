@@ -18,3 +18,12 @@ The live segments are precorded with 1 minute or 5 minutes or blank content to a
 This works by the dj looking for the segment and using stereo tools to switch the inputs to the board.
 
 ![](https://github.com/nh3000-org/broadcast/blob/main/screenshots/djconsole.png)
+
+The DJ console displays relevent information about the current on-air and future schedule.
+
+
+Notice the DJPM-181-PLAYONCE category, it will skip the on-air if there is no content loaded.
+
+If the DJ prerecorded content it will play.
+
+If the content is a placeholder then the DJ can use stereo tools to swicth to mic.
