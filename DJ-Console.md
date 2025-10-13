@@ -1,0 +1,19 @@
+# Disk Jockey Console
+
+This console is used in conjunction with Stereo Tools to inject live content into the stream.
+
+The console indicates where the player is in reguards to the schedule.
+
+A basic assumption is that the category you want to insert into is NWS (News Weather Sports) ir a DJ segment.
+
+The system does not know the length of the talking segments so it assumes:
+
+* NWS - 60 secords or one minute (Live Only(
+* DF - 300 seconds or 5 minutes (Live Only)
+
+This segments are either pre-recorded or live.  
+
+The live segments are precorded with 1 minute or 4 minutes od blank content to act as a placeholer.
+
+This works by the dj looking for the segment and using stereo tools to switch the inputs to the board.
+
