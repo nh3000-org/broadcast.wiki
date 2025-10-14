@@ -1,6 +1,6 @@
 # Disk Jockey Console
 
-This console is used in conjunction with Stereo Tools to inject live content into the stream.
+This console is used in conjunction with Voice Meter to inject live content into the stream.
 
 The console indicates where the player is in reguards to the schedule.
 
@@ -15,7 +15,7 @@ This segments are either pre-recorded or live.
 
 The live segments are precorded with 1 minute or 5 minutes or blank content to act as a placeholer.
 
-This works by the dj looking for the segment and using stereo tools to switch the inputs to the board.
+This works by the dj looking for the segment and using Voice Meter to switch the inputs to the board.
 
 ![](https://github.com/nh3000-org/broadcast/blob/main/screenshots/djconsole.png)
 
@@ -26,4 +26,4 @@ Notice the DJPM-181-PLAYONCE category, it will skip the on-air if there is no co
 
 If the DJ prerecorded content it will play.
 
-If the content is a placeholder then the DJ can use stereo tools to swicth to mic.
+If the content is a placeholder then the DJ can use Voice Meter to swicth to mic.
