@@ -10,7 +10,7 @@ The system does not know the length of the talking segments so it assumes:
 * NWS - 60 seconds (can vary) or 1 minute (Live Only(
 * DJ - 300 seconds (can Vary) or 5 minutes (Live Only)
 
-This segments are either pre-recorded or live.  
+These segments are always pre-recorded. To go live simply record a blank segment and upload it.  
 
 The live segments are precorded with 1 minute or 5 minutes or blank content to act as a placeholder.
 
