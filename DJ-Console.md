@@ -1,10 +1,9 @@
 # Disk Jockey Console
 
-This console is used in conjunction with JACK Audio to inject live content into the stream.
 
 The console indicates where the player is in reguards to the schedule.
 
-A basic assumption is that the category you want to insert into is NWS (News Weather Sports) ir a DJ segment.
+A basic assumption is that the category you want to insert into is NWS (News Weather Sports) or a DJ segment.
 
 The system does not know the length of the talking segments so it assumes:
 
@@ -13,9 +12,9 @@ The system does not know the length of the talking segments so it assumes:
 
 This segments are either pre-recorded or live.  
 
-The live segments are precorded with 1 minute or 5 minutes or blank content to act as a placeholer.
+The live segments are precorded with 1 minute or 5 minutes or blank content to act as a placeholder.
 
-This works by the dj looking for the segment and using JACLK Audio to switch the inputs to the board.
+This works by the dj looking for the segment and swithing at the board.
 
 ![](https://github.com/nh3000-org/broadcast/blob/main/screenshots/djconsole.png)
 
@@ -26,4 +25,4 @@ Notice the DJPM-181-PLAYONCE category, it will skip the on-air if there is no co
 
 If the DJ prerecorded content it will play.
 
-If the content is a placeholder then the DJ can use JACK Audioto swicth to mic.
+If the content is a placeholder then the DJ can use the board to  swicth to mic.
