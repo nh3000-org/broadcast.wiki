@@ -7,7 +7,7 @@ A basic assumption is that the category you want to insert into is NWS (News Wea
 
 The system does not know the length of the talking segments so it assumes:
 
-* NWS - 60 seconds (can vary) or 1 minute (Live Only(
+* NWS - 60 seconds (can vary) or 1 minute (Live Only)
 * DJ - 300 seconds (can Vary) or 5 minutes (Live Only)
 
 These segments are always pre-recorded. To go live simply record a blank segment and upload it.  
