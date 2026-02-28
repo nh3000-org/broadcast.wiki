@@ -44,6 +44,50 @@ KbdInteractiveAuthentication yes
 
 systemctl restart ssh
 
+or 
+
+SH Key Access on Ubuntu enables secure, passwordless login to your Ubuntu server using cryptographic key pairs. 
+
+Step 1: Generate SSH Key Pair
+On your local machine (client), generate a key pair using:
+
+ssh-keygen -t ed25519 -C "your_email@example.com"
+
+Press Enter to accept the default file location (~/.ssh/id_ed25519).
+Strongly recommended: Set a passphrase for added security. 
+Step 2: Copy Public Key to Ubuntu Server
+Use ssh-copy-id for the easiest method (requires temporary password access):
+
+ssh-copy-id username@server_ip
+
+If ssh-copy-id is unavailable, manually copy the public key:
+
+cat ~/.ssh/id_ed25519.pub | ssh username@server_ip "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+
+Step 3: Test Key-Based Authentication
+Attempt to log in:
+
+ssh username@server_ip
+
+You will be prompted for your private key's passphrase (if set). 
+If successful, you are now logged in without a password. 
+Step 4: Enhance Security (Recommended)
+Disable password authentication to prevent brute-force attacks:
+
+Log in to your Ubuntu server via SSH (using the key).
+Edit the SSH daemon config:
+sudo nano /etc/ssh/sshd_config
+
+Set:
+PasswordAuthentication no
+PermitRootLogin no
+
+Save and exit, then restart SSH:
+sudo systemctl restart ssh
+
+Warning: Ensure you have another working access method (e.g., console) before disabling password authentication. If you lose access, you may be locked out. 
+
+
 # HTTPS Web Server
 
 go to broadcast/cmd/servehttp
