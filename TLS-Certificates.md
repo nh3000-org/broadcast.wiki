@@ -11,7 +11,8 @@ Install these in the same directory where the certificates are going to be store
 Setup NATS server and client authentication using self signed certificate.
 
 First setup the Certificate Authority for signing the server and client requests.
-## Edit ca-rootjson
+
+## Edit ca-root.json
 
     `{
     "signing": {
