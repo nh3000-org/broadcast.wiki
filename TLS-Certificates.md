@@ -1,4 +1,4 @@
-We use Cloudfare`s CFSSL tool to handle out certificate chain.
+We use Cloudfare`s CFSSL tool to handle our certificate chain.
 
 Here is a link for Cloudfare ssl for linux amd64: [cfssl](https://github.com/cloudflare/cfssl/releases/download/v1.6.4/cfssl_1.6.4_linux_amd64).
 
