@@ -31,17 +31,21 @@ Some Options
 
 Looks like the server is going to cost 5k each and need 2.
 
-[HPE ProLiant ML110 Gen11 5416S 2.0GHz 16-core 1P 32GB-R VROC 8SFF 800W RPS Server](https://www.newegg.com/hpe-proliant-ml110-gen11-tower/p/0XP-00VY-00AY3?Item=0XP-00VY-00AY3&SoldByNewegg=1)
+1x https://www.newegg.com/hpe-proliant-dl360-g12-p90002-005-tower/p/N82E16859319333
 
-or 
+1x https://www.newegg.com/gigabyte-gv-r9060xtgaming-oc-16gd-radeon-rx-9060-xt-16gb-graphics-card-triple-fans/p/N82E16814932806?Item=N82E16814932806
 
-[Dell PowerEdge T150](https://www.newegg.com/server-system-configurator/PowerEdge-T150-Server/59-155-957)
+1x https://www.newegg.com/msi-aegis-zs2-gaming-desktop-geforce-rtx-5080-amd-ryzen-9-7900x-32gb-ddr5-2tb-m-2-nvme-gen4-ssd-c7nvv-1278us-black/p/N82E16883151597
+
+2x [Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm) per server
+
+2x https://www.newegg.com/creative-sound-blasterx-ae-5-plus/p/N82E16829102109
 
 and 
 
 [Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm) per server
 
-[Graphics Card](https://www.newegg.com/p/pl?d=NVIDIA+GeForce+RTX+4060+Ti) per server
+
 
 [Optimod](https://www.orban.com/overview-optimod-5950-audio-processor) at broadcast tower
 
