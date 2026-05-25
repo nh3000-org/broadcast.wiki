@@ -41,6 +41,7 @@ Looks like the server is going to cost 5k each and need 2.
 
 2x https://www.newegg.com/creative-sound-blasterx-ae-5-plus/p/N82E16829102109
 
+2x https://www.newegg.com/seagate-ironwolf-pro-st4000nt001-4tb/p/N82E16822185079
 and 
 
 [Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm) per server
